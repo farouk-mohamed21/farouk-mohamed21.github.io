@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farouk Mohamed | Software Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="farouk_style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Farouk<span>.</span></a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <div class="menu-btn" id="menu-btn">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero section">
+            <div class="container hero-container grid-2">
+                <div class="hero-content fade-in">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="hero-title">Farouk Mohamed</h1>
+                    <h2 class="hero-subtitle"><span id="typewriter"></span><span class="cursor">|</span></h2>
+                    <p class="hero-desc">
+                        Passionate Software Engineering undergraduate seeking a challenging entry-level position or
+                        internship. Skilled in translating business requirements into logical code using OOP principles
+                        and Data Structures. Committed to writing clean, maintainable code and continuously learning
+                        new technologies to solve real-world technical challenges.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                        <a href="https://drive.google.com/uc?export=download&id=1BUYZ-Cp8c7C-_kpVS29gsUmoyjml3rAw" target="_blank" class="btn btn-download" id="cv-btn"><i class="fas fa-download"></i> Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in delay-1">
+                    <div class="img-placeholder blob">
+                        <img src="الصوره1.png" alt="Farouk Mohamed" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title fade-in">About Me</h2>
+                <div class="about-container grid-2 fade-in">
+                    <div class="about-image">
+                        <div class="img-wrapper">
+                            <div class="photo-placeholder">
+                                <img src="الصوره1.png" alt="Farouk Mohamed">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <p>I'm a Computer Science undergraduate at Modern Academy for Engineering and Technology,
+                            deeply passionate about software engineering and the art of building robust, scalable
+                            systems. My approach blends academic rigor with real-world application.</p>
+                        <p>I believe great software starts with clean architecture. I focus on SOLID principles,
+                            meaningful abstractions, and code that future developers will appreciate. Whether working
+                            on backend systems or exploring deep learning, I bring curiosity and discipline to every
+                            challenge.</p>
+                        <p>Currently seeking internship or entry-level opportunities where I can contribute
+                            meaningfully while continuing to grow as an engineer.</p>
+                        <div class="interests mt-4">
+                            <h3>My Interests</h3>
+                            <ul class="interest-list">
+                                <li><i class="fa-solid fa-server"></i> Backend Development</li>
+                                <li><i class="fa-solid fa-brain"></i> Artificial Intelligence & Deep Learning</li>
+                                <li><i class="fa-solid fa-puzzle-piece"></i> Problem Solving & Algorithms</li>
+                                <li><i class="fa-solid fa-layer-group"></i> Clean Architecture & SOLID Principles</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills section bg-alt">
+            <div class="container">
+                <h2 class="section-title fade-in">Tech Skills</h2>
+                <div class="skills-grid fade-in">
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>C#</li>
+                            <li>Python</li>
+                            <li>SQL</li>
+                            <li>Java EE</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Concepts</h3>
+                        <ul>
+                            <li>Object-Oriented Programming (OOP)</li>
+                            <li>Data Structures & Algorithms</li>
+                            <li>SOLID Principles</li>
+                            <li>Memory Management</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <h3>Frameworks & Libraries</h3>
+                        <ul>
+                            <li>.NET (Console Apps)</li>
+                            <li>LINQ</li>
+                            <li>Deep Learning (NVIDIA)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-toolbox"></i></div>
+                        <h3>Tools & Tech</h3>
+                        <ul>
+                            <li>Git & GitHub</li>
+                            <li>SQL Server</li>
+                            <li>Visual Studio & VS Code</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title fade-in">My Projects</h2>
+                <div class="projects-grid fade-in">
+
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fa-solid fa-users-rectangle"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Student Management System</h3>
+                            <p>A console-based application for managing student records, grades, and enrollment built
+                                with a strong focus on OOP and clean architecture.</p>
+                            <ul class="project-features">
+                                <li><i class="fa-solid fa-check"></i> Register and manage student records</li>
+                                <li><i class="fa-solid fa-check"></i> OOP + LINQ + layered architecture</li>
+                                <li><i class="fa-solid fa-check"></i> Clean separation of concerns</li>
+                            </ul>
+                            <div class="project-tech-tags mt-3">
+                                <span class="tag">C#</span>
+                                <span class="tag">.NET</span>
+                                <span class="tag">OOP</span>
+                                <span class="tag">LINQ</span>
+                            </div>
+                            <div class="project-links mt-3">
+                                <a href="https://github.com/farouk21" target="_blank" class="btn btn-sm">
+                                    <i class="fa-brands fa-github"></i> View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Library Management CLI</h3>
+                            <p>A command-line library system implementing SOLID principles and data structure
+                                optimizations with SQL Server persistence.</p>
+                            <ul class="project-features">
+                                <li><i class="fa-solid fa-check"></i> Book inventory & member management</li>
+                                <li><i class="fa-solid fa-check"></i> Borrowing workflows</li>
+                                <li><i class="fa-solid fa-check"></i> SQL Server database storage</li>
+                            </ul>
+                            <div class="project-tech-tags mt-3">
+                                <span class="tag">C#</span>
+                                <span class="tag">SQL Server</span>
+                                <span class="tag">SOLID</span>
+                                <span class="tag">DSA</span>
+                            </div>
+                            <div class="project-links mt-3">
+                                <a href="https://github.com/farouk21" target="_blank" class="btn btn-sm">
+                                    <i class="fa-brands fa-github"></i> View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Python Data Pipeline</h3>
+                            <p>A Python-based ETL pipeline developed during NTI internship for processing and
+                                transforming datasets with validation and error handling.</p>
+                            <ul class="project-features">
+                                <li><i class="fa-solid fa-check"></i> Data cleaning & validation</li>
+                                <li><i class="fa-solid fa-check"></i> Database storage integration</li>
+                                <li><i class="fa-solid fa-check"></i> Comprehensive error handling</li>
+                            </ul>
+                            <div class="project-tech-tags mt-3">
+                                <span class="tag">Python</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">ETL</span>
+                            </div>
+                            <div class="project-links mt-3">
+                                <a href="https://github.com/farouk21" target="_blank" class="btn btn-sm">
+                                    <i class="fa-brands fa-github"></i> View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Neural Network Classifier</h3>
+                            <p>Built and optimized a neural network classifier as part of NVIDIA's Deep Learning
+                                course, trained on image datasets with hyperparameter tuning.</p>
+                            <ul class="project-features">
+                                <li><i class="fa-solid fa-check"></i> Image dataset training</li>
+                                <li><i class="fa-solid fa-check"></i> Hyperparameter tuning</li>
+                                <li><i class="fa-solid fa-check"></i> Performance benchmarking</li>
+                            </ul>
+                            <div class="project-tech-tags mt-3">
+                                <span class="tag">Python</span>
+                                <span class="tag">Deep Learning</span>
+                                <span class="tag">NVIDIA</span>
+                            </div>
+                            <div class="project-links mt-3">
+                                <a href="https://github.com/farouk21" target="_blank" class="btn btn-sm">
+                                    <i class="fa-brands fa-github"></i> View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & EDUCATION -->
+        <section id="education" class="education section bg-alt">
+            <div class="container">
+                <h2 class="section-title fade-in">Experience & Education</h2>
+                <div class="edu-grid grid-2 fade-in">
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-briefcase"></i> Work Experience</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h4>Full Stack .NET Web Developer</h4>
+                                <h5>Depi</h5>
+                                <span class="badge">Dec 2025 – Present</span>
+                                <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem;">Developing full stack web applications using the .NET ecosystem with modern frontend and backend technologies.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h4>Python Intern</h4>
+                                <h5>NTI — National Telecommunication Institute</h5>
+                                <span class="badge">Aug 2025 – Sep 2025</span>
+                                <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem;">Gained practical experience in Python programming, backend development, and working with databases on real-world projects.</p>
+                            </div>
+                        </div>
+
+                        <h3 class="column-title mt-4"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h4>Bachelor of Engineering in Computer Science</h4>
+                                <h5>Modern Academy for Engineering and Technology</h5>
+                                <span class="badge">Sep 2023 – Present</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-certificate"></i> Certifications</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h4>Getting Started with Deep Learning</h4>
+                                <h5>NVIDIA Deep Learning Institute</h5>
+                                <span class="badge">Sep 2025</span>
+                                <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem;">Hands-on training in building and optimizing neural networks led by NVIDIA experts.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h4>Python Programming & Backend Development</h4>
+                                <h5>NTI Internship Certificate</h5>
+                                <span class="badge">2025</span>
+                            </div>
+                        </div>
+
+                        <h3 class="column-title mt-4"><i class="fa-solid fa-language"></i> Languages</h3>
+                        <div class="skills-bar">
+                            <div class="lang-item">
+                                <span>Arabic (Native)</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                            <div class="lang-item mt-3">
+                                <span>English (Conversational)</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 65%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title fade-in">Get In Touch</h2>
+                <div class="contact-container grid-2 fade-in">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always open to discussing new opportunities, internships, and exciting software
+                            engineering challenges. Feel free to reach out!</p>
+                        <div class="contact-details mt-4">
+                            <div class="contact-detail-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+201200841015">+20 120 084 1015</a>
+                            </div>
+                            <div class="contact-detail-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:farouk21.mohamed22@gmail.com">farouk21.mohamed22@gmail.com</a>
+                            </div>
+                            <div class="contact-detail-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>Cairo,Egypt</span>
+                            </div>
+                        </div>
+                        <div class="social-links mt-4">
+                            <a href="https://github.com/farouk-mohamed21" target="_blank" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/farouk-mohamed-" target="_blank" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form action="#" method="POST" id="form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Farouk Mohamed. All rights reserved.</p>
+            </div>
+            <a href="#home" class="scroll-top" aria-label="Scroll to Top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="farouk_script.js"></script>
+</body>
+
+</html>
