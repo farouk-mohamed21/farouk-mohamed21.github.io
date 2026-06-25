@@ -160,3 +160,75 @@ document.addEventListener('DOMContentLoaded', () => {
             document.body.removeChild(link);
         });
     }
+    // ── Portfolio API ─────────────────────────────────────────────
+const API_URL = 'https://localhost:7134';
+
+// Load Projects from API
+async function loadProjects() {
+    try {
+        const response = await fetch(`${API_URL}/api/projects`);
+        const projects = await response.json();
+        
+        const container = document.getElementById('projects-container');
+        if (!container) return;
+        
+        container.innerHTML = projects.map(p => `
+            <div class="project-card fade-in">
+                <h3>${p.title}</h3>
+                <p>${p.description}</p>
+                <p><strong>🛠 Technologies:</strong> ${p.technologies}</p>
+                <div class="project-links">
+                    ${p.gitHubUrl ? `<a href="${p.gitHubUrl}" target="_blank">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>` : ''}
+                    ${p.liveUrl ? `<a href="${p.liveUrl}" target="_blank">
+                        <i class="fa-solid fa-globe"></i> Live Demo
+                    </a>` : ''}
+                </div>
+            </div>
+        `).join('');
+    } catch (error) {
+        console.error('Error loading projects:', error);
+    }
+}
+
+// Send Contact Message
+async function sendMessage(event) {
+    event.preventDefault();
+    
+    const btn = event.target.querySelector('button[type="submit"]');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+
+    const data = {
+        name:    document.getElementById('name').value,
+        email:   document.getElementById('email').value,
+        subject: document.getElementById('subject')?.value || 'Portfolio Contact',
+        message: document.getElementById('message').value
+    };
+    
+    try {
+        const response = await fetch(`${API_URL}/api/contact`, {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body:    JSON.stringify(data)
+        });
+        
+        const result = await response.json();
+        alert('✅ ' + result.message);
+        event.target.reset();
+    } catch (error) {
+        alert('❌ Error sending message. Please try again.');
+    } finally {
+        btn.textContent = 'Send Message';
+        btn.disabled = false;
+    }
+}
+
+// Initialize API calls
+document.addEventListener('DOMContentLoaded', () => {
+    loadProjects();
+    
+    const form = document.getElementById('contact-form');
+    if (form) form.addEventListener('submit', sendMessage);
+});
